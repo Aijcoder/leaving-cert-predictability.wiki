@@ -13,4 +13,5 @@
 - [How it was done](How-it-was-done)
 - [What this cannot tell you](What-this-cannot-tell-you)
 
+[Interactive page](https://aijcoder.github.io/leaving-cert-predictability/)
 [Repository](https://github.com/Aijcoder/leaving-cert-predictability)

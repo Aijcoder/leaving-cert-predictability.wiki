@@ -8,6 +8,8 @@ This wiki reports what happened across **74 real papers** — Physics 2002–202
 
 > **This is a record of exams that have already happened.** Nothing here predicts what will be on a future paper, and the study's own result is that the one idea people usually mean by "predicting" — that a topic is *due* because it has been away a while — does not work.
 
+**[Open the interactive version →](https://aijcoder.github.io/leaving-cert-predictability/)** — the same results with charts you can hover and tables you can sort. This wiki is the plain-text companion.
+
 ## The short answer
 
 **Revising the topics that come up most often is worth real marks. Guessing the rotation is worth nothing.**
